@@ -1,0 +1,13 @@
+<article class="po-article">
+  <div class="po-container">
+    <a href="/blog" class="po-back">&larr; Back to blog</a>
+
+    <h1 class="po-title"><%= post.title %></h1>
+    <p class="po-date"><%= post.createdAt.toDateString() %></p>
+
+    <img src="<%= post.image %>" alt="<%= post.title %>" class="po-image">
+
+    <p class="po-description"><%= post.description %></p>
+    <div class="po-body"><%= post.body %></div>
+  </div>
+</article>

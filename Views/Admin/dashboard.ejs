@@ -1,0 +1,37 @@
+<section class="db-wrap">
+  <div class="db-top">
+    <h1 class="db-title">Dashboard</h1>
+    <a href="/Admin/add-post" class="db-btn db-btn-primary">+ Add new post</a>
+  </div>
+
+  <div class="db-card">
+    <table class="db-table">
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Date</th>
+          <th class="db-right">Actions</th>
+        </tr>
+      </thead>
+      <tbody>
+        <% if (posts.length === 0) { %>
+          <tr><td colspan="3" class="db-empty">No posts yet. Add your first one.</td></tr>
+        <% } %>
+        <% posts.forEach(post => { %>
+          <tr>
+            <td class="db-post-title"><%= post.title %></td>
+            <td class="db-date"><%= post.createdAt.toDateString() %></td>
+            <td class="db-actions">
+              <a href="/post/<%= post._id %>" class="db-btn db-btn-light">View</a>
+              <a href="/Admin/edit-post/<%= post._id %>" class="db-btn db-btn-edit">Edit</a>
+              <form action="/Admin/delete-post/<%= post._id %>" method="POST"
+                    onsubmit="return confirm('Delete this post?')">
+                <button type="submit" class="db-btn db-btn-danger">Delete</button>
+              </form>
+            </td>
+          </tr>
+        <% }) %>
+      </tbody>
+    </table>
+  </div>
+</section>

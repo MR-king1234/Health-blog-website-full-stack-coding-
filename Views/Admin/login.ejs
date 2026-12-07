@@ -1,0 +1,26 @@
+<section class="lg-page">
+  <div class="lg-card">
+    <h1 class="lg-title">Admin Login</h1>
+    <p class="lg-subtitle">Sign in to manage your blog.</p>
+
+    <% if (typeof error !== 'undefined' && error) { %>
+      <p class="lg-error"><%= error %></p>
+    <% } %>
+
+    <form class="lg-form"  method="POST">
+      <div class="lg-field">
+        <label for="username">Username</label>
+        <input type="text" id="username" name="username" placeholder="Enter your username" required>
+      </div>
+
+      <div class="lg-field">
+        <label for="password">Password</label>
+        <input type="password" id="password" name="password" placeholder="Enter your password" required>
+      </div>
+
+      <button type="submit" class="lg-btn">Log in</button>
+    </form>
+
+    <a href="/" class="lg-back">&larr; Back to website</a>
+  </div>
+</section>

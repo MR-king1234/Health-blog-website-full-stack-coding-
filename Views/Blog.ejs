@@ -1,0 +1,32 @@
+
+                
+        <!-- Blog banner -->
+            <section class="bl-hero">
+            <div class="bl-container">
+                <h1>The Blog</h1>
+                <p>Guides and tips for healthier everyday living.</p>
+            </div>
+            </section>
+
+            <!-- Posts -->
+            <section class="bl-posts">
+            <div class="bl-container">
+                <div class="bl-grid">
+
+
+               <!-- ONE POST CARD: put your EJS loop around this -->     
+                <% posts.forEach (post => { %>
+                    <article class="bl-card">
+                    <h2 class="bl-card-title"><a href="/post/<%= post._id %>"><%= post.title %></a></h2>
+                    <img src="<%= post.image %>" alt="<%= post.title %>" class="bl-card-image">
+                    <p class="bl-card-date"><%= post.createdAt.toDateString() %></p>
+                    <p class="bl-card-text"><%= post.description %></p>
+                    <a href="/post/<%= post._id %>" class="bl-card-link">Read more</a>
+                </article>
+                <% }) %>
+
+                <!-- END OF ONE POST CARD -->
+
+                </div>
+            </div>
+            </section>

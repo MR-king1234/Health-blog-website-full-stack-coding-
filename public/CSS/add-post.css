@@ -1,0 +1,34 @@
+.db-card form {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 24px;
+}
+
+.db-card form input,
+.db-card form textarea {
+  width: 100%;
+  padding: 12px 14px;
+  font: inherit;
+  border: 1px solid #d0d5dd;
+  border-radius: 8px;
+  background: #fff;
+  box-sizing: border-box;
+}
+
+.db-card form input:focus,
+.db-card form textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+.db-card form textarea {
+  resize: vertical;
+  min-height: 220px;
+}
+
+.db-card form button {
+  align-self: flex-start;
+  cursor: pointer;
+}

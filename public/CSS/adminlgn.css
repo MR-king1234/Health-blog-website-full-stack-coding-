@@ -1,0 +1,103 @@
+/* ===== Admin login ===== */
+.lg-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+  background: #f0fdfa;
+  font-family: 'Montserrat', sans-serif;
+}
+
+.lg-card {
+  width: 100%;
+  max-width: 400px;
+  background: #ffffff;
+  border: 1px solid #d5eeea;
+  border-radius: 16px;
+  padding: 36px 30px;
+  box-shadow: 0 10px 30px rgba(15, 118, 110, 0.1);
+}
+
+.lg-title {
+  margin: 0 0 6px;
+  font-size: 1.7rem;
+  font-weight: 700;
+  color: #134e4a;
+  text-align: center;
+}
+
+.lg-subtitle {
+  margin: 0 0 24px;
+  font-size: 0.95rem;
+  color: #6b7280;
+  text-align: center;
+}
+
+.lg-error {
+  margin: 0 0 18px;
+  padding: 10px 14px;
+  background: #fee2e2;
+  border: 1px solid #fca5a5;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  color: #991b1b;
+}
+
+.lg-form {
+  display: grid;
+  gap: 18px;
+}
+
+.lg-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #374151;
+}
+
+.lg-field input {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cbd5d1;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  box-sizing: border-box;
+}
+
+.lg-field input:focus {
+  outline: 2px solid #0f766e;
+  border-color: #0f766e;
+}
+
+.lg-btn {
+  padding: 13px;
+  background: #0f766e;
+  color: #ffffff;
+  border: 0;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.lg-btn:hover {
+  background: #115e59;
+}
+
+.lg-back {
+  display: block;
+  margin-top: 22px;
+  text-align: center;
+  font-size: 0.9rem;
+  color: #0f766e;
+  text-decoration: none;
+}
+
+.lg-back:hover {
+  text-decoration: underline;
+}

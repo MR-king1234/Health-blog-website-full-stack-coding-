@@ -1,0 +1,140 @@
+.db-wrap {
+  max-width: 1000px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.db-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.db-title {
+  margin: 0;
+  font-size: 2rem;
+  color: #17504d;
+}
+
+/* Table card */
+.db-card {
+  background: #fff;
+  border: 1px solid #e3e8e7;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+
+.db-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.db-table th {
+  text-align: left;
+  padding: 14px 18px;
+  background: #f1f7f6;
+  color: #17504d;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.db-table td {
+  padding: 14px 18px;
+  border-top: 1px solid #e3e8e7;
+  vertical-align: middle;
+}
+
+.db-table tbody tr:hover {
+  background: #f8fbfa;
+}
+
+.db-post-title {
+  font-weight: 600;
+  color: #222;
+}
+
+.db-date {
+  color: #666;
+  font-size: 0.9rem;
+  white-space: nowrap;
+}
+
+.db-right {
+  text-align: right;
+}
+
+.db-empty {
+  text-align: center;
+  color: #777;
+  padding: 30px;
+}
+
+/* Action buttons sit in one row */
+.db-actions {
+  display: flex;
+  justify-content: flex-end;
+  align-items: center;
+  gap: 8px;
+}
+
+.db-actions form {
+  margin: 0;
+}
+
+/* Buttons (links and real buttons look the same) */
+.db-btn {
+  display: inline-block;
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+
+.db-btn:hover {
+  transform: translateY(-1px);
+}
+
+.db-btn-primary {
+  background: #137a6e;
+  color: #fff;
+  padding: 10px 18px;
+}
+.db-btn-primary:hover { background: #0f635a; }
+
+.db-btn-light {
+  background: #e8f0ef;
+  color: #17504d;
+}
+.db-btn-light:hover { background: #d6e5e3; }
+
+.db-btn-edit {
+  background: #fff3d6;
+  color: #8a6100;
+}
+.db-btn-edit:hover { background: #ffe9b3; }
+
+.db-btn-danger {
+  background: #fde8e8;
+  color: #b42318;
+}
+.db-btn-danger:hover { background: #fbd0d0; }
+
+
+/* Small screens */
+@media (max-width: 600px) {
+  .db-actions {
+    flex-wrap: wrap;
+    justify-content: flex-start;
+  }
+}

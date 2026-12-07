@@ -1,0 +1,16 @@
+<section class="db-wrap">
+  <div class="db-top">
+    <h1 class="db-title">Add new post</h1>
+  </div>
+
+  <div class="db-card">
+    <form action="/Admin/add-post" method="POST">
+      <input type="text" name="title" placeholder="Title" required>
+      <input type="text" name="image" placeholder="Image URL" required>
+      <input type="text" name="description" placeholder="Short description" required>
+      <textarea name="body" rows="12" placeholder="Post content" required></textarea>
+
+      <button type="submit" class="db-btn db-btn-primary">Publish</button>
+    </form>
+  </div>
+</section>

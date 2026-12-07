@@ -1,0 +1,120 @@
+.pf-wrap {
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  font-family: "Montserrat", sans-serif;
+}
+
+.pf-top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.pf-title {
+  margin: 0;
+  font-size: 2rem;
+  color: #17504d;
+}
+
+.pf-back {
+  color: #137a6e;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+.pf-back:hover { text-decoration: underline; }
+
+/* Form card */
+.pf-card {
+  background: #fff;
+  border: 1px solid #e3e8e7;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+  padding: 28px;
+}
+
+.pf-field {
+  margin-bottom: 20px;
+}
+
+.pf-field label {
+  display: block;
+  margin-bottom: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #17504d;
+}
+
+.pf-field input,
+.pf-field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid #cfd9d7;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.95rem;
+  color: #222;
+  background: #fff;
+  box-sizing: border-box;
+  transition: border-color 0.2s, box-shadow 0.2s;
+}
+
+.pf-field textarea {
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.pf-field input:focus,
+.pf-field textarea:focus {
+  outline: none;
+  border-color: #137a6e;
+  box-shadow: 0 0 0 3px rgba(19, 122, 110, 0.15);
+}
+
+.pf-field small {
+  display: block;
+  margin-top: 6px;
+  color: #777;
+  font-size: 0.8rem;
+}
+
+/* Buttons */
+.pf-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.pf-btn {
+  display: inline-block;
+  padding: 11px 22px;
+  border: none;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  cursor: pointer;
+  transition: background 0.2s, transform 0.1s;
+}
+.pf-btn:hover { transform: translateY(-1px); }
+
+.pf-btn-primary {
+  background: #137a6e;
+  color: #fff;
+}
+.pf-btn-primary:hover { background: #0f635a; }
+
+.pf-btn-light {
+  background: #e8f0ef;
+  color: #17504d;
+}
+.pf-btn-light:hover { background: #d6e5e3; }
+
+@media (max-width: 600px) {
+  .pf-card { padding: 20px; }
+}

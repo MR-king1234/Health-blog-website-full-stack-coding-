@@ -16,7 +16,15 @@ const PORT = process.env.PORT || 5000
 
 connectDB();
 
-app.use(express.static('public'));
+app.use(express.static('public'));   
+app.use(express.urlencoded({ extended: true }));
+
+app.use(session({
+  secret: 'change-this-secret',
+  resave: false,
+  saveUninitialized: false,
+  store: mongoStore.create({ mongoUrl: process.env.MONGODB_URI }),
+}));
 
 //Templating: EJS + layouts
 app.use(expressLayout);
